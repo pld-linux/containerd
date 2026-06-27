@@ -1,14 +1,14 @@
 Summary:	An open and reliable container runtime
 Name:		containerd
-Version:	1.7.30
+Version:	2.3.2
 Release:	1
 License:	Apache v2.0
 Group:		Applications
 Source0:	https://github.com/containerd/containerd/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	dfc8eb0c521a8fd418509d908e847846
+# Source0-md5:	336dc00c1e4d049b1e1c2b05c16f6535
 Patch0:		systemd.patch
 URL:		https://containerd.io/
-BuildRequires:	golang >= 1.21
+BuildRequires:	golang >= 1.26.3
 BuildRequires:	linux-libc-headers >= 7:4.12
 BuildRequires:	rpmbuild(macros) >= 2.009
 Requires:	runc >= 1.1.13
@@ -63,8 +63,6 @@ rm -rf $RPM_BUILD_ROOT
 %defattr(644,root,root,755)
 %doc {ADOPTERS,BUILDING,README,RELEASES,ROADMAP,SCOPE}.md
 %attr(755,root,root) %{_bindir}/containerd
-%attr(755,root,root) %{_bindir}/containerd-shim
-%attr(755,root,root) %{_bindir}/containerd-shim-runc-v1
 %attr(755,root,root) %{_bindir}/containerd-shim-runc-v2
 %attr(755,root,root) %{_bindir}/containerd-stress
 %attr(755,root,root) %{_bindir}/ctr
