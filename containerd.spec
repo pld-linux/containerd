@@ -1,14 +1,14 @@
 Summary:	An open and reliable container runtime
 Name:		containerd
-Version:	2.3.2
+Version:	2.3.7
 Release:	1
 License:	Apache v2.0
 Group:		Applications
 Source0:	https://github.com/containerd/containerd/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	336dc00c1e4d049b1e1c2b05c16f6535
+# Source0-md5:	d1fd11ba01f70bdbc3579a4b8664a0b7
 Patch0:		systemd.patch
 URL:		https://containerd.io/
-BuildRequires:	golang >= 1.26.3
+BuildRequires:	golang >= 1.26.8
 BuildRequires:	linux-libc-headers >= 7:4.12
 BuildRequires:	rpmbuild(macros) >= 2.009
 Requires:	runc >= 1.1.13
